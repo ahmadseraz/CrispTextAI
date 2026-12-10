@@ -40,7 +40,7 @@ CrispTextAI requests only the permissions required for its single purpose of wri
 * **`contextMenus`:** Adds a right-click menu option to send highlighted text to CrispTextAI.
 * **`clipboardWrite`:** Copies rewritten or corrected text to your system clipboard exclusively when you click a **Copy** button.
 * **`offscreen`:** Handles browser API or clipboard operations required by Manifest V3 service workers during user-initiated actions.
-* **`Host Permissions (`http://*/*`, `https://*/*`)`:** Enables text selection and replacement on webpages you visit and allows direct network requests from your browser to your configured OpenAI-compatible API endpoint.
+* **Host Permissions (`http://*/*`, `https://*/*`):** Enables text selection and replacement on webpages you visit and allows direct network requests from your browser to your configured OpenAI-compatible API endpoint.
 
 ## 5. Data Sharing, Sale, and Retention
 
