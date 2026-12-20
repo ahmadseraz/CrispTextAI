@@ -10,7 +10,7 @@ CrispTextAI (“the Extension”) is a privacy-first Google Chrome extension des
 
 CrispTextAI operates on a **user-chosen engine** model:
 
-*   **Local engine (private by default):** Small language models (e.g., SmolLM2, Qwen3, Llama 3.2, Gemma, Phi, Mistral) are downloaded once from public Hugging Face repositories (mlc-ai) and cached on the user's device. All text processing happens locally via WebGPU—**no text ever leaves the device**.
+*   **Local engine (private by default):** Small language models (e.g., popular open-weight small language models) are downloaded once from public Hugging Face repositories (mlc-ai) and cached on the user's device. All text processing happens locally via WebGPU—**no text ever leaves the device**.
 *   **API engine (Bring-Your-Own-Endpoint / Bring-Your-Own-Credentials):** When selected, text and the user's API key are sent directly from the browser to the exact API endpoint URL the user configures.
 *   **No Developer Servers:** The developer of CrispTextAI does not operate any backend servers, analytics databases, or telemetry endpoints.
 *   **No Tracking or Ads:** The Extension contains no third-party tracking scripts, analytics SDKs, or advertising networks.
