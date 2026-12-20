@@ -5,7 +5,7 @@ Privacy Policy for CrispTextAI
 
 CrispTextAI (“the Extension”) is a privacy-first Google Chrome extension designed to provide AI-powered writing assistance—including tone and style rewrites and inline grammar and spelling corrections—directly from the Chrome Side Panel and on webpages. The Extension supports two processing engines, and the user chooses which one to use: a **local WebGPU engine** that runs small language models entirely on-device, or a **user-configured OpenAI-compatible API endpoint**.
 
-1. Overview & Architecture
+#1. Overview & Architecture
 ---------------------------
 
 CrispTextAI operates on a **user-chosen engine** model:
@@ -15,7 +15,7 @@ CrispTextAI operates on a **user-chosen engine** model:
 *   **No Developer Servers:** The developer of CrispTextAI does not operate any backend servers, analytics databases, or telemetry endpoints.
 *   **No Tracking or Ads:** The Extension contains no third-party tracking scripts, analytics SDKs, or advertising networks.
 
-2. Information Stored Locally
+#2. Information Stored Locally
 ------------------------------
 
 To function, CrispTextAI saves configuration locally on the user's device using Chrome’s built-in storage API (`chrome.storage.local`):
@@ -29,7 +29,7 @@ To function, CrispTextAI saves configuration locally on the user's device using 
 
 When the local engine is used, the browser’s **Cache Storage** (under the extension’s origin) also holds the downloaded model weights, tokenizer files, and WebAssembly libraries—ranging from a few hundred megabytes to several gigabytes per model. All of this data remains on the local device, is never transmitted to the Extension’s developer, and can be removed at any time via the “Downloaded on this device” list in Settings or by uninstalling the Extension.
 
-3. How User Text & Data Are Processed
+#3. How User Text & Data Are Processed
 --------------------------------------
 
 CrispTextAI processes webpage content and user-entered text **only when the user explicitly initiates an action** (such as clicking **Process**, **Run**, or selecting a quick action):
@@ -39,7 +39,7 @@ CrispTextAI processes webpage content and user-entered text **only when the user
 *   **Transmission to the Configured Endpoint (API engine mode):** That text—along with the configured API key in the request header—is sent directly from the browser over HTTP/HTTPS to the **exact API endpoint URL configured by the user**.
 *   **Third-Party Endpoint Policies:** Because the user chooses the AI provider or self-hosted endpoint (e.g., OpenAI, a local LLM server, or another compatible provider), any text sent to that endpoint is governed by the privacy policy and terms of service of the endpoint provider selected.
 
-4. Browser Permissions Used
+#4. Browser Permissions Used
 ----------------------------
 
 CrispTextAI requests only the permissions required for its single purpose of writing assistance:
@@ -52,23 +52,23 @@ CrispTextAI requests only the permissions required for its single purpose of wri
 *   **`offscreen`:** Hosts the local WebGPU inference engine (model download and text processing) and supports browser API operations required by Manifest V3 service workers during user-initiated actions.
 *   **Host Permissions (`http://*/*`, `https://*/*`):** Enables text selection and replacement on webpages visited, allows direct network requests from the browser to the user-configured OpenAI-compatible API endpoint, and allows downloading public model files from Hugging Face when the local engine is used.
 
-5. Data Sharing, Sale, and Retention
+#5. Data Sharing, Sale, and Retention
 -------------------------------------
 
 *   **No Data Sale or Transfer:** CrispTextAI does not sell, rent, trade, or transfer user data to third parties, data brokers, or advertisers.
 *   **Retention:** CrispTextAI does not retain logs or copies of processed text. In API engine mode, text exists only transiently in memory during the active session and is cleared when the user clicks **Clear**, **Discard**, or closes the panel. Locally stored settings persist until modified or until the Extension is uninstalled. Downloaded local-model weights persist in Cache Storage until the user deletes them in Settings or uninstalls the Extension.
 
-6. Children’s Privacy
+#6. Children’s Privacy
 ----------------------
 
 CrispTextAI is not directed at children under the age of 13, and we do not knowingly collect personal information from children.
 
-7. Changes to This Privacy Policy
+#7. Changes to This Privacy Policy
 ----------------------------------
 
 If CrispTextAI’s data practices change in future updates, this Privacy Policy will be updated with a revised “Last Updated” date in this repository.
 
-8. Contact
+#8. Contact
 -----------
 
 If you have questions about this Privacy Policy or how CrispTextAI handles data, please open an issue in this GitHub repository or contact the developer via the support link listed on the Chrome Web Store listing.
